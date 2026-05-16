@@ -7,5 +7,8 @@ public class App {
 
         float novoValor = Utils.calcularAcrescimo(100.00f, 10.00f);
         System.out.println(novoValor);
+
+        float valorDesconto = Utils.calcularDesconto(100.00f, 20.00f);
+        System.out.println(valorDesconto);
     }
 }  

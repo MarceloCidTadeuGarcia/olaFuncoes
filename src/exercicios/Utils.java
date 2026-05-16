@@ -11,4 +11,11 @@ public class Utils {
        float percentualCalculado = 1 + (percentual/100);
        return valor * percentualCalculado;
     }
+
+    public static float calcularDesconto(float valor, float percentual){
+        float percentualCalculado = 1 - (percentual/100);
+        return valor * percentualCalculado;
+    }
+
+
 }
